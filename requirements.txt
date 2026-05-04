@@ -1,0 +1,33 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# LlamaIndex Core
+llama-index
+llama-index-core
+
+# LlamaIndex Integrations
+llama-parse  # Document parsing (90+ formats)
+llama-index-readers-file  # File readers
+llama-index-embeddings-openai  # OpenAI embeddings
+llama-index-llms-openai  # OpenAI LLM
+llama-index-vector-stores-qdrant  # Qdrant vector store
+
+# Vector Database
+qdrant-client
+
+# OpenAI
+openai
+
+# AutoGen/AG2
+ag2
+autogen
+
+# Utilities
+python-multipart
+aiofiles  # Async file operations
+
+# Optional but Recommended
+python-dotenv  # Environment variable management

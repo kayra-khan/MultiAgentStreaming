@@ -1,0 +1,70 @@
+### Test Perplexity Plugin
+POST http://localhost:8000/chat/perplexity
+Content-Type: application/json
+
+{
+    "message": "Give me Silver Market data"
+}
+
+### Test AutoGen via OpenAI-compatible endpoint (non-streaming)
+POST http://localhost:8000/chat/completions
+Content-Type: application/json
+
+{
+    "model": "autogen",
+    "messages": [
+        {"role": "user", "content": "Explain the concept of quantum entanglement"}
+    ],
+    "stream": false
+}
+
+### Test AG2 Chat web browser
+POST http://localhost:8000/api/chat/ag2
+Content-Type: application/json
+
+{
+    "message": "Browse the web and open trtworld.com",
+    "model": "gpt-5.1"
+}
+
+### Test AG2 Chat perplexity search
+POST http://localhost:8000/api/chat/ag2
+Content-Type: application/json
+
+{
+    "message": "Do a water market analysis",
+    "model": "gpt-5.1"
+}
+
+### Test Direct RAG Query with Body
+POST http://localhost:8000/api/ingestion/query
+Content-Type: application/x-www-form-urlencoded
+
+query=What are the main topics?&tenant_id=tenant_123&top_k=3
+
+### Test RAG Query - Via AG2 Agent (Full Agent Experience)
+POST http://localhost:8000/api/chat/ag2
+Content-Type: application/json
+
+{
+    "message": "Search the knowledge base and summarize what documents we have",
+    "model": "gpt-5.1"
+}
+
+### Test RAG Query - Specific Question via AG2
+POST http://localhost:8000/api/chat/ag2
+Content-Type: application/json
+
+{
+    "message": "What are the main topics in our knowledge base?",
+    "model": "gpt-5.1"
+}
+
+### Test RAG Query - Direct Question About Content
+POST http://localhost:8000/api/chat/ag2
+Content-Type: application/json
+
+{
+    "message": "What does the uploaded document say about [YOUR TOPIC]?",
+    "model": "gpt-5.1"
+}

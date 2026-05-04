@@ -1,0 +1,28 @@
+# Environment variables (contains secrets)
+.env
+
+# Config with secrets (auto-generated at startup from .env)
+app/config/config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
