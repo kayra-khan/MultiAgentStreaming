@@ -3,7 +3,7 @@ POST http://localhost:8000/chat/perplexity
 Content-Type: application/json
 
 {
-    "message": "Give me Silver Market data"
+    "message": "Give me Silver Market datas"
 }
 
 ### Test AutoGen via OpenAI-compatible endpoint (non-streaming)
